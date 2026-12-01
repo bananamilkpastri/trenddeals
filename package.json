@@ -1,0 +1,8 @@
+{
+  "name": "trenddeals-affiliate",
+  "version": "1.0.0",
+  "description": "Automated AliExpress Trending Products & Daily Deals Showcase",
+  "scripts": {
+    "update-products": "node scripts/fetch-products.js"
+  }
+}

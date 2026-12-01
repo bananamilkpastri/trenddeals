@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrendDeals — Daily Hot Deals &amp; Trending Products</title>
+  <meta name="description" content="Discover daily trending products, flash deals, and top-rated gadgets updated automatically every day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">🔥</span>
+        <div>
+          <span class="brand-name">Trend<span>Deals</span></span>
+          <p class="brand-tag">Daily Hot Products &amp; Global Flash Deals</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <input type="search" id="search-input" placeholder="Search trending products..." aria-label="Search" />
+        <button id="theme-toggle" class="btn-util">🌙 Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Top Adsterra 728x90 -->
+    <div class="ad-banner-top">
+      <span class="ad-label">Advertisement</span>
+      <script>
+        atOptions = {
+          'key' : '35faeb4538c51ff1e92b23471acedd91',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://czernik.org/22/35faeb4538c51ff1e92b23471acedd91"></script>
+    </div>
+
+    <div class="section-head">
+      <h1>🔥 Today's Trending Products</h1>
+      <span id="product-count" class="meta-text">Loading deals...</span>
+    </div>
+
+    <div id="products-grid" class="products-grid">
+      <div class="loading-box">Loading trending products...</div>
+    </div>
+
+    <!-- Bottom Native Banner Adsterra -->
+    <section class="ad-native-box">
+      <div class="ad-label">Sponsored Content</div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://czernik.org/21/1af07c575cee4e0c41226ec84d8b6fd0"></script>
+      <div id="container-1af07c575cee4e0c41226ec84d8b6fd0"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-now">2026</span> <strong>TrendDeals</strong> — Curated Daily Deals &amp; Affiliate Picks.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
